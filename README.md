@@ -1,6 +1,6 @@
 # UML Designer
 
-Standalone browser tool for inspecting and editing a UML-style data model generated from SQL-flavored markdown.
+Standalone browser tool for inspecting and editing a UML-style data model generated from SQL-flavored markdown. The bundled example is a complex ecommerce operating model.
 
 The app parses `CREATE TABLE IF NOT EXISTS ...` blocks, extracts fields and foreign keys, and renders a draggable relationship canvas. Card positions, viewport state, annotations, and notes are persisted under `generated/`.
 
@@ -33,7 +33,7 @@ http://localhost:5173
 
 ## Using Another Model File
 
-By default the server reads:
+By default the server reads the bundled ecommerce model:
 
 ```text
 data/CONTENT_MCP_DATA_MODEL.md
