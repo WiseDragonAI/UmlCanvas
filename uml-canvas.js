@@ -12,28 +12,28 @@ import {
   relationshipEdges,
   sourceEvidence,
   tabRegistry,
-} from "./content-mcp-model-data.js";
+} from "./uml-canvas-data.js";
 
-const root = document.getElementById("content-mcp-root");
+const root = document.getElementById("uml-canvas-root");
 const diagramSize = { width: 15100, height: 13400 };
 const zoomBounds = { min: 0.08, max: 2.2 };
 const initialViewportInset = 72;
 const backgroundPattern = { honeycomb: 38 };
-const stateEndpoint = "/api/content-mcp-model/state";
-const refreshEndpoint = "/api/content-mcp-model/refresh";
-const positionsEndpoint = "/api/content-mcp-model/positions";
-const notesEndpoint = "/api/content-mcp-model/notes";
-const transcribeEndpoint = "/api/content-mcp-model/transcribe";
+const stateEndpoint = "/api/uml-canvas/state";
+const refreshEndpoint = "/api/uml-canvas/refresh";
+const positionsEndpoint = "/api/uml-canvas/positions";
+const notesEndpoint = "/api/uml-canvas/notes";
+const transcribeEndpoint = "/api/uml-canvas/transcribe";
 const annotationColors = ["#00c2ff", "#22c55e", "#8b5cf6", "#f59e0b", "#10b981", "#f97316", "#ec4899", "#14b8a6", "#84cc16", "#94a3b8"];
 let modelEntities = [];
 let modelRelationships = [];
 let modelNotes = {};
 let canvasAnnotations = [];
 let currentModelState = null;
-let stateNotice = "Loading canonical model";
+let stateNotice = "Loading data model";
 let selectedDomainId = "commerce";
 let selectedEntityId = "";
-let activeFlowId = "lead";
+let activeFlowId = "browse";
 let canvasTransform = { x: 0, y: 0, scale: 1 };
 let savedCanvasViewport = null;
 let entityPositions = {};
@@ -95,7 +95,7 @@ async function requestModelState({ refresh = false } = {}) {
 }
 
 async function loadModelState({ refresh = false, resetView = false } = {}) {
-  stateNotice = refresh ? "Refreshing canonical model" : "Loading canonical model";
+  stateNotice = refresh ? "Refreshing data model" : "Loading data model";
   render();
   try {
     const state = await requestModelState({ refresh });

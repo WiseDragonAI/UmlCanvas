@@ -34,7 +34,7 @@ The root URL is the product entrypoint and serves the canvas directly.
 By default the server reads the bundled ecommerce model:
 
 ```text
-data/CONTENT_MCP_DATA_MODEL.md
+data/ecommerce-data-model.md
 ```
 
 To point the designer at another markdown file:
@@ -49,11 +49,11 @@ The source file must contain fenced SQL with `CREATE TABLE IF NOT EXISTS ...` st
 
 ## Persisted Files
 
-1. `generated/content-mcp-model-positions.json`: committed card coordinates, viewport, and annotation geometry.
-2. `generated/content-mcp-model-notes-ledger.jsonl`: committed append-only note ledger.
-3. `generated/content-mcp-model-state.json`: ignored runtime state cache regenerated from the model and ledgers.
+1. `generated/uml-canvas-positions.json`: committed card coordinates, viewport, and annotation geometry.
+2. `generated/uml-canvas-notes-ledger.jsonl`: committed append-only note ledger.
+3. `generated/uml-canvas-state.json`: ignored runtime state cache regenerated from the model and ledgers.
 
-Commit the position and note ledgers when layout or review history should travel with the repo. Do not commit `content-mcp-model-state.json`; it is rebuilt automatically.
+Commit the position and note ledgers when layout or review history should travel with the repo. Do not commit `uml-canvas-state.json`; it is rebuilt automatically.
 
 ## Browser Controls
 
@@ -66,12 +66,12 @@ Commit the position and note ledgers when layout or review history should travel
 
 ## API
 
-1. `GET /api/content-mcp-model/state`: parse the markdown and return current diagram state.
-2. `POST /api/content-mcp-model/refresh`: rebuild state from disk.
-3. `PUT /api/content-mcp-model/positions`: persist positions, viewport, and annotations.
-4. `POST /api/content-mcp-model/notes`: append a model note.
-5. `DELETE /api/content-mcp-model/notes`: append a note deletion marker.
-6. `POST /api/content-mcp-model/transcribe`: transcribe uploaded audio when `OPENAI_API_KEY` is set.
+1. `GET /api/uml-canvas/state`: parse the markdown and return current diagram state.
+2. `POST /api/uml-canvas/refresh`: rebuild state from disk.
+3. `PUT /api/uml-canvas/positions`: persist positions, viewport, and annotations.
+4. `POST /api/uml-canvas/notes`: append a model note.
+5. `DELETE /api/uml-canvas/notes`: append a note deletion marker.
+6. `POST /api/uml-canvas/transcribe`: transcribe uploaded audio when `OPENAI_API_KEY` is set.
 
 ## Voice Notes
 
@@ -92,18 +92,18 @@ OPENAI_TRANSCRIBE_MOCK_TEXT="example note" npm start
 
 ```text
 .
-├── content-mcp-model.html
-├── content-mcp-model.css
-├── content-mcp-model.js
-├── content-mcp-model-data.js
+├── uml-canvas.html
+├── uml-canvas.css
+├── uml-canvas.js
+├── uml-canvas-data.js
 ├── data/
-│   └── CONTENT_MCP_DATA_MODEL.md
+│   └── ecommerce-data-model.md
 ├── docs/
 │   └── assets/
 │       └── uml-designer-ecommerce-canvas.png
 ├── generated/
-│   ├── content-mcp-model-notes-ledger.jsonl
-│   └── content-mcp-model-positions.json
+│   ├── uml-canvas-notes-ledger.jsonl
+│   └── uml-canvas-positions.json
 ├── index.html
 ├── package.json
 └── server.js

@@ -10,12 +10,12 @@ const crypto = require("crypto");
 
 const port = Number(process.env.PORT || 5173);
 const rootDir = __dirname;
-const defaultModelPath = path.join(rootDir, "data", "CONTENT_MCP_DATA_MODEL.md");
+const defaultModelPath = path.join(rootDir, "data", "ecommerce-data-model.md");
 const canonicalModelPath = path.resolve(process.env.UML_SOURCE_PATH || process.env.MODEL_SOURCE_PATH || defaultModelPath);
 const generatedDir = path.join(rootDir, "generated");
-const generatedStatePath = path.join(generatedDir, "content-mcp-model-state.json");
-const positionStorePath = path.join(generatedDir, "content-mcp-model-positions.json");
-const noteLedgerPath = path.join(generatedDir, "content-mcp-model-notes-ledger.jsonl");
+const generatedStatePath = path.join(generatedDir, "uml-canvas-state.json");
+const positionStorePath = path.join(generatedDir, "uml-canvas-positions.json");
+const noteLedgerPath = path.join(generatedDir, "uml-canvas-notes-ledger.jsonl");
 const modelName = "ecommerce_data_model";
 const diagramSize = { width: 15100, height: 13400 };
 const cardWidth = 330;
@@ -588,15 +588,15 @@ function assertKnownNoteForDelete(note) {
 
 async function handleApiRequest(req, res, pathname) {
   try {
-    if (req.method === "GET" && pathname === "/api/content-mcp-model/state") {
+    if (req.method === "GET" && pathname === "/api/uml-canvas/state") {
       writeJson(res, 200, buildAndWriteModelState());
       return true;
     }
-    if (req.method === "POST" && pathname === "/api/content-mcp-model/refresh") {
+    if (req.method === "POST" && pathname === "/api/uml-canvas/refresh") {
       writeJson(res, 200, buildAndWriteModelState());
       return true;
     }
-    if (req.method === "PUT" && pathname === "/api/content-mcp-model/positions") {
+    if (req.method === "PUT" && pathname === "/api/uml-canvas/positions") {
       const payload = await readRequestJson(req);
       const update = assertValidPositionsPayload(payload);
       const store = readPositionStore();
@@ -609,7 +609,7 @@ async function handleApiRequest(req, res, pathname) {
       writeJson(res, 200, buildAndWriteModelState());
       return true;
     }
-    if (req.method === "POST" && pathname === "/api/content-mcp-model/notes") {
+    if (req.method === "POST" && pathname === "/api/uml-canvas/notes") {
       const payload = await readRequestJson(req);
       const note = assertValidNotePayload(payload);
       appendNoteLedgerEntry({
@@ -622,7 +622,7 @@ async function handleApiRequest(req, res, pathname) {
       writeJson(res, 200, buildAndWriteModelState());
       return true;
     }
-    if (req.method === "DELETE" && pathname === "/api/content-mcp-model/notes") {
+    if (req.method === "DELETE" && pathname === "/api/uml-canvas/notes") {
       const payload = await readRequestJson(req);
       const note = assertValidNoteDeletePayload(payload);
       assertKnownNoteForDelete(note);
@@ -638,7 +638,7 @@ async function handleApiRequest(req, res, pathname) {
       writeJson(res, 200, buildAndWriteModelState());
       return true;
     }
-    if (req.method === "POST" && pathname === "/api/content-mcp-model/transcribe") {
+    if (req.method === "POST" && pathname === "/api/uml-canvas/transcribe") {
       const audio = await readMultipartAudio(req);
       const text = await transcribeAudioFile(audio);
       writeJson(res, 200, { text });
