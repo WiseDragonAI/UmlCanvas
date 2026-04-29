@@ -4,6 +4,8 @@ Standalone browser tool for inspecting and editing a UML-style data model genera
 
 The app parses `CREATE TABLE IF NOT EXISTS ...` blocks, extracts fields and foreign keys, and renders a draggable relationship canvas. Card positions, viewport state, annotations, and notes are persisted under `generated/`.
 
+![UML Designer ecommerce canvas](docs/assets/uml-designer-ecommerce-canvas.png)
+
 ## Requirements
 
 1. Node.js 20 or newer.
@@ -96,6 +98,9 @@ OPENAI_TRANSCRIBE_MOCK_TEXT="example note" npm start
 ├── content-mcp-model-data.js
 ├── data/
 │   └── CONTENT_MCP_DATA_MODEL.md
+├── docs/
+│   └── assets/
+│       └── uml-designer-ecommerce-canvas.png
 ├── generated/
 │   ├── content-mcp-model-notes-ledger.jsonl
 │   └── content-mcp-model-positions.json

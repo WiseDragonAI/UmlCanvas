@@ -1,6 +1,6 @@
 {
   "modelName": "ecommerce_data_model",
-  "updatedAt": "2026-04-29T11:40:51.416Z",
+  "updatedAt": "2026-04-29T11:48:10.245Z",
   "positions": {
     "store": {
       "x": 760,
@@ -259,22 +259,22 @@
       "y": 2251
     },
     "webhook_subscription": {
-      "x": -970,
-      "y": 822
+      "x": -381,
+      "y": 888
     },
     "webhook_delivery": {
-      "x": -570,
-      "y": 822
+      "x": 19,
+      "y": 888
     },
     "audit_log": {
-      "x": -970,
-      "y": 1182
+      "x": -381,
+      "y": 1248
     }
   },
   "viewport": {
-    "x": 599,
-    "y": 200,
-    "scale": 0.0958
+    "x": 633,
+    "y": -371,
+    "scale": 0.6939
   },
   "annotations": [
     {
@@ -369,8 +369,8 @@
     },
     {
       "id": "zone-ops",
-      "x": -1190,
-      "y": 582,
+      "x": -601,
+      "y": 648,
       "width": 1050,
       "height": 960,
       "color": "#94a3b8",
