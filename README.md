@@ -4,6 +4,12 @@ Standalone browser tool for inspecting and editing a UML-style data model genera
 
 The app parses `CREATE TABLE IF NOT EXISTS ...` blocks, extracts fields and foreign keys, and renders a draggable relationship canvas. Card positions, viewport state, annotations, and notes are persisted under `generated/`.
 
+UML Designer is optimized for working with a Codex/Claude-style coding agent. You can hold conversations inside table cards, add notes directly on cards and zones, then ask the agent to treat the notes. The agent can answer in context because each thread is attached to the part of the model it discusses.
+
+There is also a unified conversation tab for tracking all card and zone threads from one surface. You can work from that global ledger or from the local conversation surface inside each card/zone. Voice notes are supported in the conversation ledger when transcription is configured.
+
+This tool was used to design the next evolution of DroidMaster: https://github.com/WiseDragonAI/DroidMaster
+
 ![UML Designer ecommerce canvas](docs/assets/uml-designer-ecommerce-canvas.png)
 
 ## Requirements
@@ -61,8 +67,10 @@ Commit the position and note ledgers when layout or review history should travel
 2. Use the model tabs on a card to inspect specs, fields, keys, and notes.
 3. Create canvas annotations with the annotation tools.
 4. Select and drag a zone to move the zone, its label, its toolbox, and selected cards together.
-5. Use notes to retain operator/model review history.
-6. Use `?nohmr=1` on the URL to disable hot reload for a session.
+5. Add card and zone notes as model-review threads for a coding agent to treat.
+6. Open `Conversations` to review every card and zone thread from one ledger.
+7. Record voice notes in conversation threads when transcription is configured.
+8. Use `?nohmr=1` on the URL to disable hot reload for a session.
 
 ## API
 
