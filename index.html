@@ -8,12 +8,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ecommerce UML Designer</title>
-    <link rel="stylesheet" href="./uml-canvas.css" />
+    <link rel="stylesheet" href="./src/uml-canvas.css" />
   </head>
   <body>
     <main id="uml-canvas-root" class="model-shell" aria-live="polite"></main>
 
-    <script type="module" src="./uml-canvas.js"></script>
+    <script type="module" src="./src/uml-canvas.js"></script>
     <script>
       if (!new URLSearchParams(window.location.search).has("nohmr")) {
         const umlCanvasSource = new EventSource("/__hmr");

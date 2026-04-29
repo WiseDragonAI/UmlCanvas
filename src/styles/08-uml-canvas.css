@@ -1,0 +1,208 @@
+/*
+ * WHY: Styles are split so every source file stays below the DroidFleet line budget.
+ * WHAT: UML Canvas stylesheet fragment 08.
+ */
+
+
+.rule-list,
+
+.evidence-list {
+  padding-left: 24px;
+}
+
+
+.rule-list li,
+
+.evidence-list li {
+  margin-bottom: 9px;
+  color: #d9dbd4;
+  line-height: 1.48;
+}
+
+
+.io-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+
+.io-box {
+  border: 1px solid var(--line);
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+
+.flow-panel,
+
+.lifecycle-panel,
+
+.evidence-panel {
+  padding: 24px;
+}
+
+
+.flow-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+
+.flow-button {
+  min-height: 40px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+  padding: 8px 12px;
+}
+
+
+.flow-button.is-active {
+  border-color: var(--amber);
+  background: rgba(244, 191, 95, 0.1);
+}
+
+
+.flow-rail {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px 10px;
+  max-width: 980px;
+}
+
+
+.flow-step-index {
+  width: 34px;
+  display: inline-flex;
+  justify-content: center;
+  color: var(--amber);
+  font-family: var(--mono);
+}
+
+
+.flow-step {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  border-left: 2px solid var(--line-strong);
+  padding: 7px 0 7px 14px;
+  font-family: var(--mono);
+}
+
+
+.flow-outcome {
+  margin: 18px 0 0;
+  max-width: 920px;
+}
+
+
+.lifecycle-panel {
+  display: grid;
+  gap: 12px;
+}
+
+
+.lifecycle-row {
+  border: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.16);
+  padding: 16px;
+}
+
+
+.state-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+
+.state-chip {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(100, 168, 255, 0.28);
+  background: rgba(100, 168, 255, 0.07);
+  padding: 6px 9px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+
+.evidence-list {
+  display: grid;
+  gap: 8px;
+}
+
+
+.evidence-list li {
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.14);
+}
+
+
+.evidence-list strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+
+.gap-box {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid rgba(255, 79, 112, 0.3);
+  background: rgba(255, 79, 112, 0.06);
+}
+
+
+@media (max-width: 1080px) {
+  .hero-panel,
+  .uml-panel,
+  .map-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .uml-header,
+  .uml-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .uml-inspector {
+    grid-template-columns: 1fr;
+  }
+
+  .uml-header {
+    display: grid;
+    align-items: start;
+  }
+
+  .model-toolbar,
+  .model-view-switcher {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .uml-canvas {
+    height: calc(100vh - 132px);
+    min-height: 560px;
+  }
+
+  .map-panel {
+    grid-template-areas:
+      "heading"
+      "detail"
+      "map";
+  }
+
+  .domain-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

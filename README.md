@@ -124,10 +124,18 @@ OPENAI_TRANSCRIBE_MOCK_TEXT="example note" npm start
 
 ```text
 .
-├── uml-canvas.html
-├── uml-canvas.css
-├── uml-canvas.js
-├── uml-canvas-data.js
+├── src/
+│   ├── server.js
+│   ├── server/
+│   │   └── *.js
+│   ├── frontend/
+│   │   └── *-canvas-fragment.js
+│   ├── styles/
+│   │   └── *-uml-canvas.css
+│   ├── uml-canvas.html
+│   ├── uml-canvas.css
+│   ├── uml-canvas.js
+│   └── uml-canvas-data.js
 ├── data/
 │   └── ecommerce-data-model.md
 ├── docs/
@@ -140,10 +148,11 @@ OPENAI_TRANSCRIBE_MOCK_TEXT="example note" npm start
 │   └── uml-canvas-positions.json
 ├── index.html
 ├── AGENTS.md
-├── package.json
-└── server.js
+└── package.json
 ```
 
 ## Development Notes
 
-The server uses Node built-ins only. It watches local frontend files for changes and pushes a browser reload event over `/__hmr`. Generated position and note files are intentionally plain JSON/JSONL so they can be committed when layout state matters.
+The server uses Node built-ins only. Source files follow the DroidFleet-style `WHY`/`WHAT` convention and stay under 300 lines. Browser code is kept in small fragments under `src/frontend/` and served as one generated ES module without a build step. CSS is split under `src/styles/` and imported from the stable `src/uml-canvas.css` URL.
+
+The server watches local frontend files for changes and pushes a browser reload event over `/__hmr`. Generated position and note files are intentionally plain JSON/JSONL so they can be committed when layout state matters.

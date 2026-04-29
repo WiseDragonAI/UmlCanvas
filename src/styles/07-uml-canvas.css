@@ -1,0 +1,254 @@
+/*
+ * WHY: Styles are split so every source file stays below the DroidFleet line budget.
+ * WHAT: UML Canvas stylesheet fragment 07.
+ */
+
+
+.domain-card:hover,
+
+.domain-card.is-selected {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.065);
+}
+
+
+.domain-card strong {
+  font-size: 20px;
+  letter-spacing: 0;
+}
+
+
+.domain-role,
+
+.domain-count {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+
+.domain-strapline {
+  color: #c8cbc2;
+  line-height: 1.45;
+}
+
+
+.domain-count {
+  margin-top: auto;
+}
+
+
+.accent-cyan {
+  --accent: var(--cyan);
+}
+
+
+.accent-green {
+  --accent: var(--green);
+}
+
+
+.accent-amber {
+  --accent: var(--amber);
+}
+
+
+.accent-coral {
+  --accent: var(--coral);
+}
+
+
+.accent-violet {
+  --accent: var(--violet);
+}
+
+
+.accent-red {
+  --accent: var(--red);
+}
+
+
+.accent-steel {
+  --accent: var(--steel);
+}
+
+
+.accent-blue {
+  --accent: var(--blue);
+}
+
+
+.accent-sky {
+  --accent: var(--sky);
+}
+
+
+.accent-emerald {
+  --accent: var(--emerald);
+}
+
+
+.accent-purple {
+  --accent: var(--purple);
+}
+
+
+.accent-gold {
+  --accent: var(--gold);
+}
+
+
+.accent-orange {
+  --accent: var(--orange);
+}
+
+
+.accent-pink {
+  --accent: var(--pink);
+}
+
+
+.accent-teal {
+  --accent: var(--teal);
+}
+
+
+.accent-lime {
+  --accent: var(--lime);
+}
+
+
+.accent-slate {
+  --accent: var(--slate);
+}
+
+
+.accent-cyan,
+
+.accent-green,
+
+.accent-amber,
+
+.accent-coral,
+
+.accent-violet,
+
+.accent-red,
+
+.accent-steel,
+
+.accent-blue,
+
+.accent-sky,
+
+.accent-emerald,
+
+.accent-purple,
+
+.accent-gold,
+
+.accent-orange,
+
+.accent-pink,
+
+.accent-teal,
+
+.accent-lime,
+
+.accent-slate {
+  border-color: color-mix(in srgb, var(--accent), transparent 68%);
+}
+
+
+.domain-card.is-selected {
+  box-shadow: inset 0 0 0 1px var(--accent), 0 16px 34px rgba(0, 0, 0, 0.24);
+}
+
+
+.map-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(380px, 0.9fr);
+  grid-template-areas:
+    "heading detail"
+    "map detail";
+  gap: 18px;
+  padding: 24px;
+}
+
+
+.section-heading {
+  grid-area: heading;
+}
+
+
+.relationship-map {
+  grid-area: map;
+  display: grid;
+  gap: 8px;
+}
+
+
+.edge-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(120px, 0.72fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  border: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.16);
+  color: var(--ink);
+  padding: 9px;
+  text-align: left;
+}
+
+
+.edge-row.is-hot {
+  border-color: rgba(255, 118, 104, 0.48);
+  background: rgba(255, 118, 104, 0.06);
+}
+
+
+.edge-node {
+  border: 1px solid color-mix(in srgb, var(--accent), transparent 62%);
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--ink);
+}
+
+
+.edge-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+
+.detail-panel {
+  grid-area: detail;
+  border: 1px solid color-mix(in srgb, var(--accent), transparent 54%);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--accent), transparent 88%), transparent 42%),
+    var(--panel-strong);
+  padding: 22px;
+}
+
+
+.detail-strapline,
+
+.lifecycle-row p,
+
+.flow-outcome {
+  color: #d2d5cd;
+  line-height: 1.55;
+}
+
+
+.detail-block {
+  margin-top: 22px;
+}

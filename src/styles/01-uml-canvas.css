@@ -1,0 +1,252 @@
+/*
+ * WHY: Styles are split so every source file stays below the DroidFleet line budget.
+ * WHAT: UML Canvas stylesheet fragment 01.
+ */
+
+
+.model-refresh-button:hover {
+  border-color: var(--cyan);
+  background: rgba(56, 217, 232, 0.1);
+}
+
+
+.model-refresh-button.is-active {
+  border-color: var(--amber);
+  background: rgba(244, 191, 95, 0.12);
+  color: var(--amber);
+}
+
+
+.model-view-button.is-active {
+  border-color: var(--cyan);
+  background: rgba(56, 217, 232, 0.1);
+}
+
+
+.annotation-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+.annotation-swatch {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 3px rgba(8, 10, 9, 0.72);
+}
+
+
+.annotation-swatch.is-active {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 1px var(--swatch), inset 0 0 0 3px rgba(8, 10, 9, 0.72);
+}
+
+
+.conversation-drawer {
+  position: absolute;
+  top: 64px;
+  right: 14px;
+  bottom: 14px;
+  z-index: 20;
+  width: min(520px, calc(100vw - 28px));
+  margin: 0;
+  border: 1px solid var(--line);
+  background: rgba(8, 8, 8, 0.94);
+  padding: 14px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.62);
+}
+
+
+.conversation-drawer-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+
+.conversation-filter {
+  min-height: 34px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted);
+  padding: 6px 10px;
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+
+.conversation-filter.is-active {
+  border-color: var(--amber);
+  color: var(--amber);
+  background: rgba(244, 191, 95, 0.1);
+}
+
+
+.conversation-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+.conversation-item,
+
+.conversation-empty {
+  min-width: 0;
+}
+
+
+.conversation-open {
+  width: 100%;
+  min-height: 126px;
+  display: grid;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--ink);
+  padding: 10px;
+  text-align: left;
+}
+
+
+.conversation-item.needs-operator .conversation-open {
+  border-color: color-mix(in srgb, var(--amber), transparent 32%);
+  background: rgba(244, 191, 95, 0.08);
+}
+
+
+.conversation-kind,
+
+.conversation-meta,
+
+.conversation-empty {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+
+.conversation-open strong {
+  overflow-wrap: anywhere;
+}
+
+
+.conversation-open p {
+  margin: 0;
+  color: #d4d7cf;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+
+.conversation-detail {
+  display: grid;
+  gap: 12px;
+}
+
+
+.conversation-detail-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+
+.conversation-back,
+
+.conversation-post,
+
+.conversation-voice {
+  min-height: 34px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--ink);
+  padding: 6px 10px;
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+
+.conversation-voice.is-recording {
+  border-color: var(--red);
+  color: var(--red);
+  background: rgba(255, 79, 112, 0.12);
+}
+
+
+.conversation-context {
+  margin: 0;
+  border-left: 2px solid var(--cyan);
+  padding-left: 10px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+
+.conversation-history {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+.conversation-message {
+  border-left: 2px solid var(--line-strong);
+  background: rgba(255, 255, 255, 0.025);
+  padding: 9px 10px;
+}
+
+
+.conversation-message.role-assistant {
+  border-left-color: var(--amber);
+}
+
+
+.conversation-message.role-operator {
+  border-left-color: var(--cyan);
+}
+
+
+.conversation-message-role {
+  display: block;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+
+.conversation-message-meta,
+
+.card-note-meta,
+
+.zone-comment-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+
+.conversation-message-delete,

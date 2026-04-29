@@ -1,0 +1,254 @@
+/*
+ * WHY: Styles are split so every source file stays below the DroidFleet line budget.
+ * WHAT: UML Canvas stylesheet fragment 00.
+ */
+
+:root {
+  color-scheme: dark;
+  --ink: #f3f0e7;
+  --muted: #a8ada9;
+  --dim: #747d78;
+  --bg: #080808;
+  --bg-2: #101010;
+  --panel: rgba(20, 20, 20, 0.86);
+  --panel-strong: rgba(30, 30, 30, 0.96);
+  --line: rgba(243, 240, 231, 0.14);
+  --line-strong: rgba(243, 240, 231, 0.28);
+  --cyan: #38d9e8;
+  --sky: #00c2ff;
+  --green: #7bd88f;
+  --emerald: #22c55e;
+  --amber: #f4bf5f;
+  --gold: #f59e0b;
+  --coral: #ff7668;
+  --orange: #f97316;
+  --violet: #b09cff;
+  --purple: #8b5cf6;
+  --red: #ff4f70;
+  --pink: #ec4899;
+  --teal: #14b8a6;
+  --lime: #84cc16;
+  --steel: #93a4b7;
+  --slate: #94a3b8;
+  --blue: #64a8ff;
+  --honeycomb-size: 38px;
+  --honeycomb-cell: #080808;
+  --honeycomb-border: #090909;
+  --canvas-bg: var(--honeycomb-border);
+  --honeycomb-line: var(--honeycomb-cell);
+  --honeycomb-edge: #0000, var(--honeycomb-line) 0.24deg 119.76deg, #0000 120deg;
+  --honeycomb-a: conic-gradient(from 60deg at 56.25% calc(425% / 6), var(--honeycomb-edge));
+  --honeycomb-b: conic-gradient(from 180deg at 43.75% calc(425% / 6), var(--honeycomb-edge));
+  --honeycomb-c: conic-gradient(from -60deg at 50% calc(175% / 12), var(--honeycomb-edge));
+  --canvas-scale: 1;
+  --canvas-bg-x: 0px;
+  --canvas-bg-y: 0px;
+  --canvas-honeycomb-width: 76px;
+  --canvas-honeycomb-height: 131.48px;
+  --canvas-honeycomb-step-x: 38px;
+  --canvas-honeycomb-step-y: 65.74px;
+  --shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
+  --mono: "Ubuntu", sans-serif;
+  --sans: "Ubuntu", sans-serif;
+}
+
+
+html,
+
+body,
+
+.model-shell,
+
+.uml-panel,
+
+.uml-canvas {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+
+.uml-panel {
+  padding: 0;
+  border: 0;
+  background: var(--canvas-bg);
+  box-shadow: none;
+}
+
+
+.conversation-drawer {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+html,
+
+body {
+  margin: 0;
+  height: 100%;
+  min-height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+
+button,
+
+input,
+
+select {
+  font: inherit;
+}
+
+
+button {
+  cursor: pointer;
+}
+
+
+.model-shell {
+  height: 100vh;
+  min-height: 100vh;
+  width: 100vw;
+  padding: 0;
+  overflow: hidden;
+}
+
+
+.tab-shell {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 8px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: rgba(8, 10, 9, 0.82);
+  backdrop-filter: blur(16px);
+}
+
+
+.tab-button {
+  min-width: 112px;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+  padding: 8px 12px;
+}
+
+
+.tab-button small {
+  color: var(--dim);
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+
+.tab-button.is-active {
+  border-color: rgba(56, 217, 232, 0.48);
+  box-shadow: inset 0 -2px 0 var(--cyan);
+}
+
+
+.tab-button.is-tbd {
+  cursor: not-allowed;
+  color: var(--dim);
+}
+
+
+.model-content {
+  width: 100vw;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  display: grid;
+  gap: 0;
+}
+
+
+.hero-panel,
+
+.uml-panel,
+
+.map-panel,
+
+.flow-panel,
+
+.lifecycle-panel,
+
+.evidence-panel {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+
+.uml-panel {
+  width: 100%;
+  padding: 18px;
+  border-left: 0;
+  border-right: 0;
+}
+
+
+.uml-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+
+.model-toolbar,
+
+.model-view-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+}
+
+
+.model-toolbar {
+  align-items: center;
+}
+
+
+.model-state {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+
+.model-refresh-button,
+
+.model-view-button {
+  min-height: 40px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+  padding: 8px 12px;
+}

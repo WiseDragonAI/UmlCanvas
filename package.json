@@ -4,8 +4,8 @@
   "private": true,
   "description": "Standalone browser UML/data-model designer backed by SQL-flavored markdown.",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
   },
   "engines": {
     "node": ">=20"

@@ -1,0 +1,251 @@
+/*
+ * WHY: Styles are split so every source file stays below the DroidFleet line budget.
+ * WHAT: UML Canvas stylesheet fragment 02.
+ */
+
+.note-delete-button {
+  min-height: 20px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--muted);
+  padding: 2px 6px;
+  font-family: var(--mono);
+  font-size: 9px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+
+.conversation-message-delete:hover,
+
+.note-delete-button:hover {
+  border-color: var(--coral);
+  color: var(--coral);
+  background: rgba(255, 118, 104, 0.1);
+}
+
+
+.markdown-message {
+  color: #d4d7cf;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+
+.markdown-message p,
+
+.markdown-message ul {
+  margin: 0 0 8px;
+}
+
+
+.markdown-message p:last-child,
+
+.markdown-message ul:last-child {
+  margin-bottom: 0;
+}
+
+
+.markdown-message code {
+  color: var(--cyan);
+}
+
+
+.markdown-message strong {
+  color: var(--blue);
+}
+
+
+.markdown-message em {
+  color: var(--violet);
+}
+
+
+.conversation-composer {
+  position: sticky;
+  bottom: -14px;
+  display: grid;
+  gap: 8px;
+  margin: 0 -14px -14px;
+  padding: 12px 14px 14px;
+  border-top: 1px solid var(--line);
+  background: rgba(8, 8, 8, 0.98);
+}
+
+
+.conversation-input {
+  width: 100%;
+  min-height: 118px;
+  resize: vertical;
+  border: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.32);
+  color: var(--ink);
+  padding: 9px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+
+.conversation-input:focus {
+  outline: 1px solid var(--amber);
+  outline-offset: 0;
+}
+
+
+.conversation-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+
+.voice-meter {
+  min-width: 138px;
+  display: grid;
+  grid-template-columns: auto minmax(54px, 1fr);
+  align-items: center;
+  gap: 8px;
+  margin-right: auto;
+  color: var(--red);
+  font-family: var(--mono);
+  font-size: 10px;
+}
+
+
+.voice-duration {
+  min-width: 36px;
+}
+
+
+.voice-level {
+  height: 8px;
+  border: 1px solid rgba(255, 79, 112, 0.42);
+  background:
+    linear-gradient(90deg, var(--red) calc(var(--voice-level) * 100%), transparent 0),
+    rgba(255, 79, 112, 0.09);
+  box-shadow: 0 0 12px rgba(255, 79, 112, calc(var(--voice-level) * 0.42));
+}
+
+
+.uml-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+
+.uml-canvas {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  border: 0;
+  background-color: var(--canvas-bg);
+  background:
+    var(--honeycomb-a),
+    var(--honeycomb-a),
+    var(--honeycomb-b),
+    var(--honeycomb-b),
+    var(--honeycomb-c),
+    var(--honeycomb-c),
+    var(--canvas-bg);
+  background-size:
+    var(--canvas-honeycomb-width) var(--canvas-honeycomb-height),
+    var(--canvas-honeycomb-width) var(--canvas-honeycomb-height),
+    var(--canvas-honeycomb-width) var(--canvas-honeycomb-height),
+    var(--canvas-honeycomb-width) var(--canvas-honeycomb-height),
+    var(--canvas-honeycomb-width) var(--canvas-honeycomb-height),
+    var(--canvas-honeycomb-width) var(--canvas-honeycomb-height),
+    auto;
+  background-position:
+    var(--canvas-bg-x) var(--canvas-bg-y),
+    calc(var(--canvas-bg-x) + var(--canvas-honeycomb-step-x)) calc(var(--canvas-bg-y) + var(--canvas-honeycomb-step-y)),
+    var(--canvas-bg-x) var(--canvas-bg-y),
+    calc(var(--canvas-bg-x) + var(--canvas-honeycomb-step-x)) calc(var(--canvas-bg-y) + var(--canvas-honeycomb-step-y)),
+    calc(var(--canvas-bg-x) + var(--canvas-honeycomb-step-x)) var(--canvas-bg-y),
+    var(--canvas-bg-x) calc(var(--canvas-bg-y) + var(--canvas-honeycomb-step-y)),
+    0 0;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  outline: 1px solid rgba(255, 255, 255, 0.035);
+  outline-offset: -1px;
+}
+
+
+.canvas-toolbar {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  left: 14px;
+  z-index: 21;
+  justify-content: flex-end;
+  pointer-events: auto;
+}
+
+
+.shortcut-help {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(420px, calc(100vw - 28px));
+  max-height: calc(100vh - 96px);
+  overflow-y: auto;
+  border: 1px solid var(--line-strong);
+  background: rgba(12, 12, 12, 0.98);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.6);
+  padding: 16px;
+  z-index: 2147483647;
+}
+
+
+.shortcut-help h2 {
+  margin: 4px 0 12px;
+  color: var(--ink);
+  font-size: 18px;
+}
+
+
+.shortcut-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+.shortcut-list li {
+  display: grid;
+  grid-template-columns: minmax(132px, max-content) minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+
+.shortcut-list kbd {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--cyan);
+  padding: 3px 8px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+.uml-canvas.is-panning {
+  cursor: grabbing;
+}

@@ -1,0 +1,15 @@
+/*
+ * WHY: The production page needs one stable stylesheet URL while CSS stays factorized.
+ * WHAT: Imports the small UML Canvas stylesheet fragments.
+ */
+
+@import url("./styles/00-uml-canvas.css");
+@import url("./styles/01-uml-canvas.css");
+@import url("./styles/02-uml-canvas.css");
+@import url("./styles/03-uml-canvas.css");
+@import url("./styles/04-uml-canvas.css");
+@import url("./styles/05-uml-canvas.css");
+@import url("./styles/06-uml-canvas.css");
+@import url("./styles/07-uml-canvas.css");
+@import url("./styles/08-uml-canvas.css");
+@import url("./styles/09-uml-canvas.css");

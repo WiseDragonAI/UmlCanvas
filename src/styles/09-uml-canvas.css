@@ -1,0 +1,105 @@
+/*
+ * WHY: Styles are split so every source file stays below the DroidFleet line budget.
+ * WHAT: UML Canvas stylesheet fragment 09.
+ */
+
+
+@media (max-width: 680px) {
+  .model-shell {
+    padding: 0;
+  }
+
+  .tab-shell {
+    width: 100%;
+    flex-wrap: wrap;
+    overflow-x: hidden;
+  }
+
+  .tab-button {
+    flex: 1 1 calc(50% - 8px);
+    min-width: 0;
+  }
+
+  .hero-panel,
+  .uml-panel,
+  .map-panel,
+  .flow-panel,
+  .lifecycle-panel,
+  .evidence-panel {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .model-view-button {
+    flex: 1 1 100%;
+    min-width: 0;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-copy,
+  .hero-text,
+  .invariant {
+    width: 100%;
+    max-width: min(100%, 320px);
+  }
+
+  .hero-text {
+    font-size: 17px;
+  }
+
+  .pill-row {
+    max-width: 320px;
+  }
+
+  .hero-metrics,
+  .domain-grid,
+  .io-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edge-row {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .hero-text,
+  .invariant {
+    overflow-wrap: anywhere;
+  }
+}
+
+
+html,
+
+body,
+
+.model-shell,
+
+.uml-panel,
+
+.uml-canvas {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+
+.uml-panel {
+  padding: 0;
+  border: 0;
+  background: var(--canvas-bg);
+  box-shadow: none;
+}
+
+
+.conversation-drawer {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
