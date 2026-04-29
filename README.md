@@ -1,16 +1,40 @@
-# UML Designer
+# UML Canvas
 
-Standalone browser tool for inspecting and editing a UML-style data model generated from SQL-flavored markdown. The bundled example is a complex ecommerce operating model.
+Claude and Codex are good at writing web code, but they are much less reliable when asked to design a clean data model from scratch.
 
-The app parses `CREATE TABLE IF NOT EXISTS ...` blocks, extracts fields and foreign keys, and renders a draggable relationship canvas. Card positions, viewport state, annotations, and notes are persisted under `generated/`.
+That matters because the data model is the core of most software. If the tables, relationships, ownership boundaries, and invariants are wrong, the rest of the system tends to inherit that confusion.
 
-UML Designer is optimized for working with a Codex/Claude-style coding agent. You can hold conversations inside table cards, add notes directly on cards and zones, then ask the agent to treat the notes. The agent can answer in context because each thread is attached to the part of the model it discusses.
+UML Canvas is a local visual workbench for designing SQL data models with a coding agent.
 
-There is also a unified conversation tab for tracking all card and zone threads from one surface. You can work from that global ledger or from the local conversation surface inside each card/zone. Voice notes are supported in the conversation ledger when transcription is configured.
+It is not meant to be a manual diagramming surface. The goal is closer to an Unreal Engine Blueprints-style workspace for database design: a spatial model you can inspect, annotate, discuss, and ask an agent to revise.
 
 This tool was used to design the next evolution of DroidMaster: https://github.com/WiseDragonAI/DroidMaster
 
 ![UML Designer ecommerce canvas](docs/assets/uml-designer-ecommerce-canvas.png)
+
+## Problem
+
+1. Large SQL files are hard to reason about as plain text.
+2. Foreign-key relationships are easy to miss when reading DDL linearly.
+3. Schema design needs local context: what a table means, why it exists, and which boundaries it owns.
+4. LLMs often lose track of relationship structure when the model grows.
+5. Review notes are usually detached from the exact table, zone, or relationship they refer to.
+6. Asking an agent to fix the model works better when notes are attached to concrete schema context.
+
+## Solution
+
+1. Parse SQL-flavored markdown containing `CREATE TABLE IF NOT EXISTS` blocks.
+2. Render tables as draggable cards on a large relationship canvas.
+3. Highlight relationships so table dependencies are visible spatially.
+4. Group tables into colored zones such as catalog, inventory, checkout, payments, and fulfillment.
+5. Show spec-oriented context directly in each card using `-- @what:` and `-- @why:` comments.
+6. Let the user write notes directly on cards and zones.
+7. Keep a unified conversation ledger across all table and zone threads.
+8. Support voice notes when transcription is configured.
+9. Persist layout and notes as plain repo files so the agent can read and update them.
+10. Use the canvas as a shared thinking surface between the human and Claude/Codex.
+
+The bundled example is a complex ecommerce operating model.
 
 ## Requirements
 
@@ -107,12 +131,15 @@ OPENAI_TRANSCRIBE_MOCK_TEXT="example note" npm start
 ├── data/
 │   └── ecommerce-data-model.md
 ├── docs/
+│   ├── agent-skills/
+│   │   └── database-design-skills.md
 │   └── assets/
 │       └── uml-designer-ecommerce-canvas.png
 ├── generated/
 │   ├── uml-canvas-notes-ledger.jsonl
 │   └── uml-canvas-positions.json
 ├── index.html
+├── AGENTS.md
 ├── package.json
 └── server.js
 ```
