@@ -448,14 +448,17 @@ function parseColumn(line) {
 }
 
 function inferDomainId(tableName) {
-  if (/^(org|organization|billing|team|member|role|permission|grant|guest|decision|audit)/.test(tableName)) return "identity";
-  if (/^(post|publication|publish|content|creative|asset|label)/.test(tableName)) return "content";
-  if (/^(interaction|social|lead|crm|message|call|email|form)/.test(tableName)) return "interaction";
-  if (/^(task|job|scheduler|automation|pipeline|prompt|worker|claim|response)/.test(tableName)) return "tasking";
-  if (/^(campaign|ad_|paid|kpi|metric|cost|budget|delivery|feedback|provider)/.test(tableName)) return "delivery";
-  if (/^(knowledge|evidence|document|chunk)/.test(tableName)) return "knowledge";
-  if (/^(template|compilation)/.test(tableName)) return "templates";
-  return "gateway";
+  if (["store", "sales_channel", "staff_user", "currency_rate"].includes(tableName)) return "platform";
+  if (/^(cart|checkout|customer_order|order_)/.test(tableName)) return "commerce";
+  if (/^(discount|gift_card|campaign|customer_segment)/.test(tableName)) return "marketing";
+  if (/^customer/.test(tableName)) return "customer";
+  if (/^(product|collection)/.test(tableName)) return "catalog";
+  if (/^(price|tax)/.test(tableName)) return "pricing";
+  if (/^(warehouse|inventory|stock|supplier|purchase)/.test(tableName)) return "inventory";
+  if (/^(payment|refund|dispute|payout)/.test(tableName)) return "payments";
+  if (/^(carrier|fulfillment|shipment|return)/.test(tableName)) return "fulfillment";
+  if (/^(webhook|audit)/.test(tableName)) return "ops";
+  return "platform";
 }
 
 function defaultPosition(index) {
@@ -691,5 +694,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(port, () => {
-  console.log(`Mockup server running at http://localhost:${port}`);
+  console.log(`UML Designer running at http://localhost:${port}`);
 });

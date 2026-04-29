@@ -1,88 +1,280 @@
 {
   "modelName": "ecommerce_data_model",
-  "updatedAt": "2026-04-29T11:38:00.000Z",
+  "updatedAt": "2026-04-29T11:37:48.580Z",
   "positions": {
-    "store": { "x": 760, "y": 900 },
-    "sales_channel": { "x": 1160, "y": 900 },
-    "staff_user": { "x": 760, "y": 1260 },
-    "currency_rate": { "x": 1160, "y": 1260 },
-
-    "customer": { "x": 760, "y": 2480 },
-    "customer_group": { "x": 1160, "y": 2240 },
-    "customer_group_member": { "x": 1560, "y": 2240 },
-    "customer_address": { "x": 1160, "y": 2600 },
-    "customer_consent": { "x": 1560, "y": 2600 },
-    "customer_session": { "x": 1160, "y": 2960 },
-
-    "product": { "x": 3400, "y": 800 },
-    "product_variant": { "x": 3800, "y": 800 },
-    "product_option": { "x": 3400, "y": 1160 },
-    "product_option_value": { "x": 3800, "y": 1160 },
-    "product_variant_option_value": { "x": 4200, "y": 1160 },
-    "product_media": { "x": 4200, "y": 800 },
-    "collection": { "x": 3400, "y": 1520 },
-    "collection_product": { "x": 3800, "y": 1520 },
-    "product_channel_listing": { "x": 4200, "y": 1520 },
-
-    "price_list": { "x": 6200, "y": 800 },
-    "price_list_item": { "x": 6600, "y": 800 },
-    "tax_zone": { "x": 6200, "y": 1160 },
-    "tax_rate": { "x": 6600, "y": 1160 },
-    "tax_line": { "x": 7000, "y": 1160 },
-
-    "warehouse": { "x": 3400, "y": 3300 },
-    "inventory_item": { "x": 3800, "y": 3300 },
-    "inventory_level": { "x": 4200, "y": 3300 },
-    "inventory_reservation": { "x": 4200, "y": 3660 },
-    "stock_movement": { "x": 3800, "y": 3660 },
-    "supplier": { "x": 3400, "y": 4020 },
-    "purchase_order": { "x": 3800, "y": 4020 },
-    "purchase_order_line": { "x": 4200, "y": 4020 },
-
-    "cart": { "x": 6200, "y": 3300 },
-    "cart_line": { "x": 6600, "y": 3300 },
-    "checkout": { "x": 7000, "y": 3300 },
-    "checkout_line": { "x": 7400, "y": 3300 },
-    "customer_order": { "x": 7000, "y": 3820 },
-    "order_line": { "x": 7400, "y": 3820 },
-    "order_status_history": { "x": 6600, "y": 4180 },
-    "order_note": { "x": 7000, "y": 4180 },
-    "order_adjustment": { "x": 7400, "y": 4180 },
-
-    "payment_provider": { "x": 9300, "y": 3180 },
-    "payment_method": { "x": 9700, "y": 3180 },
-    "payment_intent": { "x": 9700, "y": 3540 },
-    "payment_transaction": { "x": 10100, "y": 3540 },
-    "refund": { "x": 9700, "y": 3900 },
-    "refund_line": { "x": 10100, "y": 3900 },
-    "dispute": { "x": 10500, "y": 3540 },
-    "payout": { "x": 10500, "y": 3180 },
-    "payout_transaction": { "x": 10900, "y": 3360 },
-
-    "carrier_service": { "x": 9300, "y": 5720 },
-    "fulfillment_order": { "x": 9700, "y": 5720 },
-    "fulfillment_line": { "x": 10100, "y": 5720 },
-    "shipment": { "x": 9700, "y": 6080 },
-    "shipment_event": { "x": 10100, "y": 6080 },
-    "return_request": { "x": 9700, "y": 6440 },
-    "return_line": { "x": 10100, "y": 6440 },
-
-    "discount": { "x": 6200, "y": 5720 },
-    "discount_redemption": { "x": 6600, "y": 5720 },
-    "gift_card": { "x": 6200, "y": 6080 },
-    "gift_card_transaction": { "x": 6600, "y": 6080 },
-    "campaign": { "x": 6200, "y": 6440 },
-    "customer_segment": { "x": 6600, "y": 6440 },
-    "customer_segment_member": { "x": 7000, "y": 6440 },
-
-    "webhook_subscription": { "x": 11200, "y": 940 },
-    "webhook_delivery": { "x": 11600, "y": 940 },
-    "audit_log": { "x": 11200, "y": 1300 }
+    "store": {
+      "x": 760,
+      "y": 900
+    },
+    "sales_channel": {
+      "x": 1160,
+      "y": 900
+    },
+    "staff_user": {
+      "x": 760,
+      "y": 1260
+    },
+    "currency_rate": {
+      "x": 1158,
+      "y": 1260
+    },
+    "customer": {
+      "x": 760,
+      "y": 2480
+    },
+    "customer_group": {
+      "x": 1160,
+      "y": 2240
+    },
+    "customer_group_member": {
+      "x": 1560,
+      "y": 2240
+    },
+    "customer_address": {
+      "x": 1160,
+      "y": 2600
+    },
+    "customer_consent": {
+      "x": 1560,
+      "y": 2600
+    },
+    "customer_session": {
+      "x": 1160,
+      "y": 2960
+    },
+    "product": {
+      "x": 3400,
+      "y": 800
+    },
+    "product_variant": {
+      "x": 3800,
+      "y": 800
+    },
+    "product_option": {
+      "x": 3400,
+      "y": 1160
+    },
+    "product_option_value": {
+      "x": 3800,
+      "y": 1160
+    },
+    "product_variant_option_value": {
+      "x": 4200,
+      "y": 1160
+    },
+    "product_media": {
+      "x": 4200,
+      "y": 800
+    },
+    "collection": {
+      "x": 3400,
+      "y": 1520
+    },
+    "collection_product": {
+      "x": 3800,
+      "y": 1520
+    },
+    "product_channel_listing": {
+      "x": 4200,
+      "y": 1520
+    },
+    "price_list": {
+      "x": 6200,
+      "y": 800
+    },
+    "price_list_item": {
+      "x": 6600,
+      "y": 800
+    },
+    "tax_zone": {
+      "x": 6200,
+      "y": 1160
+    },
+    "tax_rate": {
+      "x": 6600,
+      "y": 1160
+    },
+    "tax_line": {
+      "x": 7000,
+      "y": 1160
+    },
+    "warehouse": {
+      "x": 3400,
+      "y": 3300
+    },
+    "inventory_item": {
+      "x": 3800,
+      "y": 3300
+    },
+    "inventory_level": {
+      "x": 4200,
+      "y": 3300
+    },
+    "inventory_reservation": {
+      "x": 4200,
+      "y": 3660
+    },
+    "stock_movement": {
+      "x": 3800,
+      "y": 3660
+    },
+    "supplier": {
+      "x": 3400,
+      "y": 4020
+    },
+    "purchase_order": {
+      "x": 3800,
+      "y": 4020
+    },
+    "purchase_order_line": {
+      "x": 4200,
+      "y": 4020
+    },
+    "cart": {
+      "x": 5911,
+      "y": 2765
+    },
+    "cart_line": {
+      "x": 6311,
+      "y": 2765
+    },
+    "checkout": {
+      "x": 6711,
+      "y": 2765
+    },
+    "checkout_line": {
+      "x": 7111,
+      "y": 2765
+    },
+    "customer_order": {
+      "x": 6711,
+      "y": 3285
+    },
+    "order_line": {
+      "x": 7111,
+      "y": 3285
+    },
+    "order_status_history": {
+      "x": 6311,
+      "y": 3645
+    },
+    "order_note": {
+      "x": 6711,
+      "y": 3645
+    },
+    "order_adjustment": {
+      "x": 7111,
+      "y": 3645
+    },
+    "payment_provider": {
+      "x": 8506,
+      "y": 2497
+    },
+    "payment_method": {
+      "x": 8906,
+      "y": 2497
+    },
+    "payment_intent": {
+      "x": 8906,
+      "y": 2857
+    },
+    "payment_transaction": {
+      "x": 9306,
+      "y": 2857
+    },
+    "refund": {
+      "x": 8906,
+      "y": 3217
+    },
+    "refund_line": {
+      "x": 9306,
+      "y": 3217
+    },
+    "dispute": {
+      "x": 9706,
+      "y": 2857
+    },
+    "payout": {
+      "x": 9706,
+      "y": 2497
+    },
+    "payout_transaction": {
+      "x": 10106,
+      "y": 2677
+    },
+    "carrier_service": {
+      "x": 9241,
+      "y": 4616
+    },
+    "fulfillment_order": {
+      "x": 9641,
+      "y": 4616
+    },
+    "fulfillment_line": {
+      "x": 10041,
+      "y": 4616
+    },
+    "shipment": {
+      "x": 9641,
+      "y": 4976
+    },
+    "shipment_event": {
+      "x": 10041,
+      "y": 4976
+    },
+    "return_request": {
+      "x": 9641,
+      "y": 5336
+    },
+    "return_line": {
+      "x": 10041,
+      "y": 5336
+    },
+    "discount": {
+      "x": 6136,
+      "y": 4871
+    },
+    "discount_redemption": {
+      "x": 6536,
+      "y": 4871
+    },
+    "gift_card": {
+      "x": 6136,
+      "y": 5231
+    },
+    "gift_card_transaction": {
+      "x": 6536,
+      "y": 5231
+    },
+    "campaign": {
+      "x": 6136,
+      "y": 5591
+    },
+    "customer_segment": {
+      "x": 6536,
+      "y": 5591
+    },
+    "customer_segment_member": {
+      "x": 6936,
+      "y": 5591
+    },
+    "webhook_subscription": {
+      "x": 8199,
+      "y": 791
+    },
+    "webhook_delivery": {
+      "x": 8599,
+      "y": 791
+    },
+    "audit_log": {
+      "x": 8199,
+      "y": 1151
+    }
   },
   "viewport": {
-    "x": -350,
-    "y": -220,
-    "scale": 0.42
+    "x": -6656,
+    "y": -3398,
+    "scale": 0.8305
   },
   "annotations": [
     {
@@ -91,7 +283,7 @@
       "y": 650,
       "width": 1180,
       "height": 960,
-      "color": "#22d3ee",
+      "color": "#00c2ff",
       "label": "Platform and tenancy",
       "comments": []
     },
@@ -101,7 +293,7 @@
       "y": 2040,
       "width": 1450,
       "height": 1250,
-      "color": "#38bdf8",
+      "color": "#22c55e",
       "label": "Customer identity",
       "comments": []
     },
@@ -111,7 +303,7 @@
       "y": 560,
       "width": 1550,
       "height": 1350,
-      "color": "#a78bfa",
+      "color": "#8b5cf6",
       "label": "Catalog and merchandising",
       "comments": []
     },
@@ -131,14 +323,14 @@
       "y": 3060,
       "width": 1550,
       "height": 1320,
-      "color": "#22c55e",
+      "color": "#7bd88f",
       "label": "Inventory and procurement",
       "comments": []
     },
     {
       "id": "zone-commerce",
-      "x": 5980,
-      "y": 3060,
+      "x": 5691,
+      "y": 2525,
       "width": 1880,
       "height": 1540,
       "color": "#f97316",
@@ -147,18 +339,18 @@
     },
     {
       "id": "zone-payments",
-      "x": 9080,
-      "y": 2940,
+      "x": 8286,
+      "y": 2257,
       "width": 2180,
       "height": 1320,
-      "color": "#e879f9",
+      "color": "#ec4899",
       "label": "Payments, refunds, and settlement",
       "comments": []
     },
     {
       "id": "zone-fulfillment",
-      "x": 9080,
-      "y": 5480,
+      "x": 9021,
+      "y": 4376,
       "width": 1450,
       "height": 1320,
       "color": "#14b8a6",
@@ -167,8 +359,8 @@
     },
     {
       "id": "zone-marketing",
-      "x": 5980,
-      "y": 5480,
+      "x": 5916,
+      "y": 4631,
       "width": 1450,
       "height": 1320,
       "color": "#84cc16",
@@ -177,11 +369,11 @@
     },
     {
       "id": "zone-ops",
-      "x": 10980,
-      "y": 700,
+      "x": 7979,
+      "y": 551,
       "width": 1050,
       "height": 960,
-      "color": "#64748b",
+      "color": "#94a3b8",
       "label": "Operations and integrations",
       "comments": []
     }

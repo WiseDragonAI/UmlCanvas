@@ -1,6 +1,6 @@
 /*
  * WHY: The data model needs a dense, readable dark interface that works on desktop and mobile.
- * WHAT: Styles the Content MCP model page, tab shell, domain cards, relationship map, flows, and evidence.
+ * WHAT: Styles the ecommerce UML model page, tab shell, domain cards, relationship map, flows, and evidence.
  */
 
 :root {
@@ -15,12 +15,21 @@
   --line: rgba(243, 240, 231, 0.14);
   --line-strong: rgba(243, 240, 231, 0.28);
   --cyan: #38d9e8;
+  --sky: #00c2ff;
   --green: #7bd88f;
+  --emerald: #22c55e;
   --amber: #f4bf5f;
+  --gold: #f59e0b;
   --coral: #ff7668;
+  --orange: #f97316;
   --violet: #b09cff;
+  --purple: #8b5cf6;
   --red: #ff4f70;
+  --pink: #ec4899;
+  --teal: #14b8a6;
+  --lime: #84cc16;
   --steel: #93a4b7;
+  --slate: #94a3b8;
   --blue: #64a8ff;
   --honeycomb-size: 38px;
   --honeycomb-cell: #080808;
@@ -1558,6 +1567,42 @@ h3 {
   --accent: var(--blue);
 }
 
+.accent-sky {
+  --accent: var(--sky);
+}
+
+.accent-emerald {
+  --accent: var(--emerald);
+}
+
+.accent-purple {
+  --accent: var(--purple);
+}
+
+.accent-gold {
+  --accent: var(--gold);
+}
+
+.accent-orange {
+  --accent: var(--orange);
+}
+
+.accent-pink {
+  --accent: var(--pink);
+}
+
+.accent-teal {
+  --accent: var(--teal);
+}
+
+.accent-lime {
+  --accent: var(--lime);
+}
+
+.accent-slate {
+  --accent: var(--slate);
+}
+
 .accent-cyan,
 .accent-green,
 .accent-amber,
@@ -1565,7 +1610,16 @@ h3 {
 .accent-violet,
 .accent-red,
 .accent-steel,
-.accent-blue {
+.accent-blue,
+.accent-sky,
+.accent-emerald,
+.accent-purple,
+.accent-gold,
+.accent-orange,
+.accent-pink,
+.accent-teal,
+.accent-lime,
+.accent-slate {
   border-color: color-mix(in srgb, var(--accent), transparent 68%);
 }
 

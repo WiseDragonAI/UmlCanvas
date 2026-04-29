@@ -1,5 +1,5 @@
 /*
- * WHY: Render the Content MCP model as an inspectable browser page without adding dependencies.
+ * WHY: Render the ecommerce UML model as an inspectable browser page without adding dependencies.
  * WHAT: Implements tab registration, domain selection, flow filtering, and source-evidence display.
  */
 
@@ -24,14 +24,14 @@ const refreshEndpoint = "/api/content-mcp-model/refresh";
 const positionsEndpoint = "/api/content-mcp-model/positions";
 const notesEndpoint = "/api/content-mcp-model/notes";
 const transcribeEndpoint = "/api/content-mcp-model/transcribe";
-const annotationColors = ["#38d9e8", "#7bd88f", "#f4bf5f", "#ff7668", "#b09cff", "#ff4f70"];
+const annotationColors = ["#00c2ff", "#22c55e", "#8b5cf6", "#f59e0b", "#10b981", "#f97316", "#ec4899", "#14b8a6", "#84cc16", "#94a3b8"];
 let modelEntities = [];
 let modelRelationships = [];
 let modelNotes = {};
 let canvasAnnotations = [];
 let currentModelState = null;
 let stateNotice = "Loading canonical model";
-let selectedDomainId = "interaction";
+let selectedDomainId = "commerce";
 let selectedEntityId = "";
 let activeFlowId = "lead";
 let canvasTransform = { x: 0, y: 0, scale: 1 };
@@ -324,7 +324,7 @@ function renderPillList(values, className = "pill") {
 }
 
 function renderTabs() {
-  const nav = el("nav", { className: "tab-shell", attrs: { "aria-label": "Content model tabs" } });
+  const nav = el("nav", { className: "tab-shell", attrs: { "aria-label": "UML model tabs" } });
   tabRegistry.forEach((tab) => {
     const button = el("button", {
       className: `tab-button ${tab.status === "ready" ? "is-active" : "is-tbd"}`,
@@ -353,10 +353,10 @@ function renderHero() {
 
   const metrics = el("div", { className: "hero-metrics" });
   [
-    ["8", "domains"],
-    ["13", "relationship groups"],
+    ["10", "domains"],
+    ["12", "relationship groups"],
     ["4", "core flows"],
-    ["5", "state machines"],
+    ["6", "state machines"],
   ].forEach(([value, label]) => {
     const item = el("div", { className: "metric-tile" });
     item.append(el("strong", { text: value }), el("span", { text: label }));
@@ -368,7 +368,7 @@ function renderHero() {
 }
 
 function domainForEntity(entity) {
-  return byId(entity.domainId) || byId("knowledge");
+  return byId(entity.domainId) || byId("platform");
 }
 
 function visibleEntities() {

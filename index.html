@@ -1,16 +1,24 @@
 <!doctype html>
 <!--
-  WHY: The repository root should open the primary designer without requiring a deep URL.
-  WHAT: Redirects local browser sessions to the UML model designer page.
+  WHY: The production entrypoint should load the designer at the root URL.
+  WHAT: Hosts the ecommerce UML canvas with hot reload and a data-driven tab shell.
 -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>UML Designer</title>
-    <meta http-equiv="refresh" content="0; url=./content-mcp-model.html" />
+    <title>Ecommerce UML Designer</title>
+    <link rel="stylesheet" href="./content-mcp-model.css" />
   </head>
   <body>
-    <a href="./content-mcp-model.html">Open UML Designer</a>
+    <main id="content-mcp-root" class="model-shell" aria-live="polite"></main>
+
+    <script type="module" src="./content-mcp-model.js"></script>
+    <script>
+      if (!new URLSearchParams(window.location.search).has("nohmr")) {
+        const contentMcpSource = new EventSource("/__hmr");
+        contentMcpSource.addEventListener("reload", () => window.location.reload());
+      }
+    </script>
   </body>
 </html>

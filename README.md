@@ -22,13 +22,13 @@ npm start
 Open:
 
 ```text
-http://localhost:5173/content-mcp-model.html
+http://localhost:5173
 ```
 
-The root URL redirects to the same designer:
+The canvas is served directly from the root URL. The old `content-mcp-model.html` path remains only as a compatibility alias.
 
 ```text
-http://localhost:5173
+http://localhost:5173/content-mcp-model.html
 ```
 
 ## Using Another Model File
