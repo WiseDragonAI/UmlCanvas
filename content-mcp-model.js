@@ -1371,6 +1371,7 @@ function renderCanvasAnnotations(stage) {
           text: annotation.label,
           attrs: {
             style: `left:${annotation.x + 14}px; top:${annotation.y + 12}px; width:${Math.max(0, annotation.width - 28)}px; --zone:${annotation.color};`,
+            "data-annotation-id": annotation.id,
           },
         }),
       );
@@ -1616,8 +1617,8 @@ function startAnnotationInteraction(event, canvas, stage, zoneNode) {
     };
     updateSelectedAnnotation(() => nextAnnotation);
     expandDiagramBoundsForAnnotation(nextAnnotation);
-    selectedZoneNode.style.left = `${nextAnnotation.x}px`;
-    selectedZoneNode.style.top = `${nextAnnotation.y}px`;
+    positionZoneNode(selectedZoneNode, nextAnnotation);
+    positionZoneCompanions(stage, nextAnnotation);
     dragEntities.forEach((entity) => {
       const origin = entityOrigins[entity.id];
       const next = {
@@ -1695,6 +1696,31 @@ function positionZoneNode(zoneNode, annotation) {
   zoneNode.style.height = `${annotation.height}px`;
 }
 
+function zoneEditorWidth(annotation) {
+  return clamp(annotation.width - 24, 280, 380);
+}
+
+function positionZoneEditor(editorNode, annotation) {
+  editorNode.style.left = `${annotation.x + 12}px`;
+  editorNode.style.top = `${annotation.y + 12}px`;
+  editorNode.style.width = `${zoneEditorWidth(annotation)}px`;
+  editorNode.style.setProperty("--zone", annotation.color);
+}
+
+function positionZoneLabel(labelNode, annotation) {
+  labelNode.style.left = `${annotation.x + 14}px`;
+  labelNode.style.top = `${annotation.y + 12}px`;
+  labelNode.style.width = `${Math.max(0, annotation.width - 28)}px`;
+  labelNode.style.setProperty("--zone", annotation.color);
+}
+
+function positionZoneCompanions(stage, annotation) {
+  const editorNode = stage.querySelector(`.zone-editor[data-annotation-id="${annotation.id}"]`);
+  if (editorNode) positionZoneEditor(editorNode, annotation);
+  const labelNode = stage.querySelector(`.canvas-zone-label[data-annotation-id="${annotation.id}"]`);
+  if (labelNode) positionZoneLabel(labelNode, annotation);
+}
+
 function startAnnotationResize(event, canvas, stage, zoneNode, handle) {
   if (event.button !== 0) return;
   event.preventDefault();
@@ -1719,6 +1745,7 @@ function startAnnotationResize(event, canvas, stage, zoneNode, handle) {
     updateSelectedAnnotation(() => nextAnnotation);
     expandDiagramBoundsForAnnotation(nextAnnotation);
     positionZoneNode(zoneNode, nextAnnotation);
+    positionZoneCompanions(stage, nextAnnotation);
     stage.style.width = `${diagramBounds.width}px`;
     stage.style.height = `${diagramBounds.height}px`;
   }
@@ -1772,11 +1799,10 @@ function deleteSelectedAnnotation() {
 function renderZoneEditor() {
   const annotation = selectedAnnotation();
   if (!annotation) return el("div");
-  const editorWidth = clamp(annotation.width - 24, 280, 380);
   const editor = el("aside", {
     className: "zone-editor",
     attrs: {
-      style: `left:${annotation.x + 12}px; top:${annotation.y + 12}px; width:${editorWidth}px; --zone:${annotation.color};`,
+      style: `left:${annotation.x + 12}px; top:${annotation.y + 12}px; width:${zoneEditorWidth(annotation)}px; --zone:${annotation.color};`,
       "data-annotation-id": annotation.id,
     },
   });
