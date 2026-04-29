@@ -13,23 +13,19 @@ No npm dependencies are required for the default local server.
 
 ## Quick Start
 
-From this repository:
+Start the local server from the repository root:
 
 ```bash
 npm start
 ```
 
-Open:
+Open the canvas:
 
 ```text
 http://localhost:5173
 ```
 
-The canvas is served directly from the root URL. The old `content-mcp-model.html` path remains only as a compatibility alias.
-
-```text
-http://localhost:5173/content-mcp-model.html
-```
+The root URL is the product entrypoint and serves the canvas directly.
 
 ## Using Another Model File
 
@@ -47,21 +43,24 @@ UML_SOURCE_PATH=/absolute/path/to/model.md npm start
 
 `MODEL_SOURCE_PATH` is also accepted as an alias.
 
+The source file must contain fenced SQL with `CREATE TABLE IF NOT EXISTS ...` statements. Table comments written immediately above a table as `-- @what:` and `-- @why:` are shown in the card spec tab.
+
 ## Persisted Files
 
-1. `generated/content-mcp-model-positions.json`: card coordinates, viewport, and annotation geometry.
-2. `generated/content-mcp-model-notes-ledger.jsonl`: append-only note ledger.
-3. `generated/content-mcp-model-state.json`: regenerated runtime state cache.
+1. `generated/content-mcp-model-positions.json`: committed card coordinates, viewport, and annotation geometry.
+2. `generated/content-mcp-model-notes-ledger.jsonl`: committed append-only note ledger.
+3. `generated/content-mcp-model-state.json`: ignored runtime state cache regenerated from the model and ledgers.
 
-`content-mcp-model-state.json` is created at runtime and ignored because it can be rebuilt from the markdown and ledgers.
+Commit the position and note ledgers when layout or review history should travel with the repo. Do not commit `content-mcp-model-state.json`; it is rebuilt automatically.
 
 ## Browser Controls
 
 1. Drag cards to reposition tables.
 2. Use the model tabs on a card to inspect specs, fields, keys, and notes.
 3. Create canvas annotations with the annotation tools.
-4. Use notes to retain operator/model review history.
-5. Use `?nohmr=1` on the URL to disable hot reload for a session.
+4. Select and drag a zone to move the zone, its label, its toolbox, and selected cards together.
+5. Use notes to retain operator/model review history.
+6. Use `?nohmr=1` on the URL to disable hot reload for a session.
 
 ## API
 
