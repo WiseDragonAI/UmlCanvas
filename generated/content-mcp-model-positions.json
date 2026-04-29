@@ -1,0 +1,570 @@
+{
+  "modelName": "content_mcp_data_model",
+  "updatedAt": "2026-04-29T11:18:12.470Z",
+  "positions": {
+    "registry_meta": {
+      "x": 4977,
+      "y": 5910
+    },
+    "organization": {
+      "x": 4200,
+      "y": 3061
+    },
+    "billing_customer": {
+      "x": 4206,
+      "y": 2619
+    },
+    "subscription": {
+      "x": 4610,
+      "y": 2588
+    },
+    "entitlement": {
+      "x": 3808,
+      "y": 2593
+    },
+    "team": {
+      "x": 5022,
+      "y": 3067
+    },
+    "team_membership": {
+      "x": 6169,
+      "y": 3579
+    },
+    "user": {
+      "x": 6551,
+      "y": 3549
+    },
+    "client": {
+      "x": 7212,
+      "y": 2641
+    },
+    "client_team_access": {
+      "x": 5027,
+      "y": 2658
+    },
+    "workspace": {
+      "x": 8314,
+      "y": 3156
+    },
+    "org_role": {
+      "x": 5037,
+      "y": 3903
+    },
+    "role_permission": {
+      "x": 4627,
+      "y": 3895
+    },
+    "team_role_binding": {
+      "x": 5479,
+      "y": 3621
+    },
+    "member_role_binding": {
+      "x": 5476,
+      "y": 3920
+    },
+    "auth_identity": {
+      "x": 6276,
+      "y": 3167
+    },
+    "auth_session": {
+      "x": 6667,
+      "y": 3087
+    },
+    "api_token": {
+      "x": 7088,
+      "y": 3131
+    },
+    "social_account_auth": {
+      "x": 9332,
+      "y": 2463
+    },
+    "workspace_team_access": {
+      "x": 7887,
+      "y": 3173
+    },
+    "social_account": {
+      "x": 9342,
+      "y": 2869
+    },
+    "post": {
+      "x": 11607,
+      "y": 2251
+    },
+    "post_type_definition": {
+      "x": 11871,
+      "y": 3956
+    },
+    "post_type_platform_support": {
+      "x": 12320,
+      "y": 3955
+    },
+    "post_asset": {
+      "x": 12834,
+      "y": 2275
+    },
+    "post_variant": {
+      "x": 12410,
+      "y": 2466
+    },
+    "publication_target": {
+      "x": 11945,
+      "y": 1947
+    },
+    "publish_attempt": {
+      "x": 12836,
+      "y": 3079
+    },
+    "metric_definition": {
+      "x": 11672,
+      "y": 4471
+    },
+    "kpi_analysis": {
+      "x": 12144,
+      "y": 4132
+    },
+    "kpi_value": {
+      "x": 12142,
+      "y": 4473
+    },
+    "interaction": {
+      "x": 10708,
+      "y": 5232
+    },
+    "social_thread": {
+      "x": 11205,
+      "y": 5257
+    },
+    "social_message": {
+      "x": 11207,
+      "y": 5671
+    },
+    "operator_language_profile": {
+      "x": 6319,
+      "y": 2350
+    },
+    "operator_readable_language": {
+      "x": 6830,
+      "y": 2355
+    },
+    "message_translation": {
+      "x": 14603,
+      "y": 4912
+    },
+    "lead_profile": {
+      "x": 10122,
+      "y": 5411
+    },
+    "lead_platform_identity": {
+      "x": 11737,
+      "y": 5741
+    },
+    "social_message_lead": {
+      "x": 12221,
+      "y": 5741
+    },
+    "interaction_lead": {
+      "x": 12655,
+      "y": 5887
+    },
+    "lead_form_submission": {
+      "x": 13151,
+      "y": 5865
+    },
+    "crm_entity": {
+      "x": 12741,
+      "y": 6253
+    },
+    "crm_event": {
+      "x": 10118,
+      "y": 5715
+    },
+    "lead_analysis_snapshot": {
+      "x": 11392,
+      "y": 5898
+    },
+    "knowledge_document": {
+      "x": 8063,
+      "y": 1847
+    },
+    "system_prompt": {
+      "x": 6607,
+      "y": 4743
+    },
+    "system_prompt_version": {
+      "x": 7079,
+      "y": 4915
+    },
+    "script": {
+      "x": 7108,
+      "y": 5254
+    },
+    "script_version": {
+      "x": 7626,
+      "y": 5217
+    },
+    "task_instance": {
+      "x": 8723,
+      "y": 5156
+    },
+    "task_type": {
+      "x": 9301,
+      "y": 5071
+    },
+    "pipeline_stage": {
+      "x": 7971,
+      "y": 4613
+    },
+    "pipeline_transition": {
+      "x": 9248,
+      "y": 4145
+    },
+    "pipeline_version": {
+      "x": 7258,
+      "y": 4245
+    },
+    "pipeline": {
+      "x": 6603,
+      "y": 4412
+    },
+    "pipeline_version_team_access": {
+      "x": 6601,
+      "y": 4129
+    },
+    "pipeline_run": {
+      "x": 8721,
+      "y": 4254
+    },
+    "pipeline_stage_run": {
+      "x": 8723,
+      "y": 4763
+    },
+    "ad_provider_object": {
+      "x": 12137,
+      "y": 3436
+    },
+    "delivery_event": {
+      "x": 12449,
+      "y": 3215
+    },
+    "paid_kpi_snapshot": {
+      "x": 12170,
+      "y": 4388
+    },
+    "paid_kpi_value": {
+      "x": 12174,
+      "y": 4732
+    },
+    "campaign_analysis_snapshot": {
+      "x": 13329,
+      "y": 4354
+    },
+    "cost_ledger": {
+      "x": 8068,
+      "y": 2907
+    },
+    "cost_allocation": {
+      "x": 8068,
+      "y": 2616
+    },
+    "budget_policy": {
+      "x": 8522,
+      "y": 2612
+    },
+    "budget_alert": {
+      "x": 8522,
+      "y": 2946
+    },
+    "feedback_event": {
+      "x": 11432,
+      "y": 3280
+    },
+    "campaign": {
+      "x": 12354,
+      "y": 3815
+    },
+    "ad_provider_account": {
+      "x": 11642,
+      "y": 3398
+    },
+    "campaign_provider_binding": {
+      "x": 12815,
+      "y": 4004
+    },
+    "creative_asset": {
+      "x": 12820,
+      "y": 2588
+    },
+    "task_template": {
+      "x": 6605,
+      "y": 5647
+    },
+    "automation_checkpoint": {
+      "x": 4176,
+      "y": 5239
+    },
+    "task_alert": {
+      "x": 9295,
+      "y": 6384
+    },
+    "scheduler_circuit_breaker": {
+      "x": 4400,
+      "y": 6374
+    },
+    "job_definition": {
+      "x": 4382,
+      "y": 4599
+    },
+    "job_schedule": {
+      "x": 4827,
+      "y": 4483
+    },
+    "job_run": {
+      "x": 4834,
+      "y": 4778
+    },
+    "task_claim": {
+      "x": 9671,
+      "y": 5830
+    },
+    "decision_handoff": {
+      "x": 6958,
+      "y": 6786
+    },
+    "audit_event": {
+      "x": 6953,
+      "y": 7047
+    },
+    "idempotency_key": {
+      "x": 6343,
+      "y": 2193
+    },
+    "outbox_event": {
+      "x": 9279,
+      "y": 5570
+    },
+    "platform_capability": {
+      "x": 10175,
+      "y": 3363
+    },
+    "automation_run": {
+      "x": 3729,
+      "y": 5224
+    },
+    "task_error_event": {
+      "x": 10037,
+      "y": 5830
+    },
+    "task_dead_letter": {
+      "x": 9302,
+      "y": 6090
+    },
+    "task_execution": {
+      "x": 10039,
+      "y": 6132
+    },
+    "task_entity_link": {
+      "x": 9305,
+      "y": 5837
+    },
+    "knowledge_chunk": {
+      "x": 7896,
+      "y": 2370
+    },
+    "knowledge_entity_link": {
+      "x": 8286,
+      "y": 2370
+    },
+    "response_action": {
+      "x": 9668,
+      "y": 6212
+    },
+    "task_template_version": {
+      "x": 7745,
+      "y": 5256
+    },
+    "platform": {
+      "x": 9670,
+      "y": 3359
+    },
+    "task_participant": {
+      "x": 8133,
+      "y": 4043
+    },
+    "conversation_session": {
+      "x": 9859,
+      "y": 4317
+    },
+    "conversation_message": {
+      "x": 10267,
+      "y": 4498
+    },
+    "chat_session": {
+      "x": 10074,
+      "y": 4183
+    },
+    "chat_message": {
+      "x": 10640,
+      "y": 4316
+    },
+    "campaign_creative": {
+      "x": 12809,
+      "y": 3460
+    },
+    "media_asset": {
+      "x": 12846,
+      "y": 2576
+    },
+    "script_bundle": {
+      "x": 6611,
+      "y": 5068
+    },
+    "script_bundle_version": {
+      "x": 7086,
+      "y": 5192
+    },
+    "script_bundle_asset": {
+      "x": 6612,
+      "y": 5331
+    }
+  },
+  "viewport": {
+    "x": -259,
+    "y": -102,
+    "scale": 0.1479
+  },
+  "annotations": [
+    {
+      "id": "zone-1777293531957",
+      "x": 6530,
+      "y": 4040,
+      "width": 2022,
+      "height": 2011,
+      "color": "#b09cff",
+      "label": "PIPELINE DEFINITION",
+      "comments": []
+    },
+    {
+      "id": "zone-1777293567029",
+      "x": 9056,
+      "y": 2177,
+      "width": 1710,
+      "height": 1547,
+      "color": "#38d9e8",
+      "label": "SOCIAL ACCOUNT",
+      "comments": []
+    },
+    {
+      "id": "zone-1777293941786",
+      "x": 4134,
+      "y": 4191,
+      "width": 1224,
+      "height": 960,
+      "color": "#b09cff",
+      "label": "SCHEDULER",
+      "comments": []
+    },
+    {
+      "id": "zone-1777307423138",
+      "x": 7794,
+      "y": 3113,
+      "width": 954,
+      "height": 359,
+      "color": "#ff4f70",
+      "label": "WORKSPACE",
+      "comments": []
+    },
+    {
+      "id": "zone-1777307515881",
+      "x": 6086,
+      "y": 3013,
+      "width": 1461,
+      "height": 850,
+      "color": "#38d9e8",
+      "label": "USER",
+      "comments": []
+    },
+    {
+      "id": "zone-1777307532758",
+      "x": 3732,
+      "y": 2464,
+      "width": 1754,
+      "height": 1022,
+      "color": "#38d9e8",
+      "label": "ORG",
+      "comments": []
+    },
+    {
+      "id": "zone-1777309125680",
+      "x": 8620,
+      "y": 4045,
+      "width": 579,
+      "height": 2003,
+      "color": "#f4bf5f",
+      "label": "TASK EXECUTION",
+      "comments": [
+        {
+          "id": "comment-1777309167574",
+          "role": "operator",
+          "message": "This seems very complicated, I cant find a good justification. Explain me what was the intent with it",
+          "timestamp": "2026-04-27T16:59:27.574Z"
+        },
+        {
+          "id": "comment-20260427165959",
+          "role": "assistant",
+          "message": "Intent: this cluster was trying to separate task lifecycle concerns: task_execution for each run attempt, task_claim for human/worker lease ownership, task_error_event for structured failures, task_dead_letter for terminal retry exhaustion, task_entity_link for subject/evidence links, and response_action for operator-approved outbound actions. The justification is auditability and retry/debug visibility. The weak point is canonical scope: if the final schema only needs the accountable work item plus execution attempts, then task_claim/task_error_event/task_dead_letter/response_action are candidates to collapse into task_instance, task_execution, and outbox_event. I did not change the model from this comment alone because the comment asks for intent, not a specific deletion.",
+          "timestamp": "2026-04-27T16:59:59Z"
+        }
+      ]
+    },
+    {
+      "id": "zone-1777317012216",
+      "x": 9973,
+      "y": 5147,
+      "width": 1653,
+      "height": 1010,
+      "color": "#ff7668",
+      "label": "CRM / LEAD",
+      "comments": []
+    },
+    {
+      "id": "zone-1777317195802",
+      "x": 11500,
+      "y": 1872,
+      "width": 1769,
+      "height": 1101,
+      "color": "#f4bf5f",
+      "label": "CONTENT",
+      "comments": []
+    },
+    {
+      "id": "zone-1777317209286",
+      "x": 11562,
+      "y": 3137,
+      "width": 1613,
+      "height": 1623,
+      "color": "#ff4f70",
+      "label": "PAID MARKETING",
+      "comments": []
+    },
+    {
+      "id": "zone-1777317238022",
+      "x": 9917,
+      "y": 4019,
+      "width": 680,
+      "height": 537,
+      "color": "#7bd88f",
+      "label": "AGNOSTIC CHAT SESSION WITH AGENT",
+      "comments": []
+    },
+    {
+      "id": "zone-1777360187867",
+      "x": 7753,
+      "y": 1742,
+      "width": 1019,
+      "height": 1025,
+      "color": "#b09cff",
+      "label": "KB",
+      "comments": []
+    }
+  ]
+}

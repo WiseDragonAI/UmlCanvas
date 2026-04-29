@@ -1,0 +1,24 @@
+<!doctype html>
+<!--
+  WHY: This page turns the Content MCP architecture notes into an inspectable browser model.
+  WHAT: It hosts a dark static visualization with hot reload and a data-driven tab shell.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Content MCP Data Model</title>
+    <link rel="stylesheet" href="./content-mcp-model.css" />
+  </head>
+  <body>
+    <main id="content-mcp-root" class="model-shell" aria-live="polite"></main>
+
+    <script type="module" src="./content-mcp-model.js"></script>
+    <script>
+      if (!new URLSearchParams(window.location.search).has("nohmr")) {
+        const contentMcpSource = new EventSource("/__hmr");
+        contentMcpSource.addEventListener("reload", () => window.location.reload());
+      }
+    </script>
+  </body>
+</html>
